@@ -18,7 +18,7 @@ const SignupPage = () => {
     try {
       await signup(email, password, name);
       navigate('/');
-    } catch (err) {
+    } catch {
       // Error handled by context
     } finally {
       setIsSubmitting(false);
