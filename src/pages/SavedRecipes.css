@@ -1,0 +1,40 @@
+.saved-recipes-page {
+  padding: 3rem 0;
+  min-height: calc(100vh - 4rem - 100px);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.header-icon {
+  color: var(--color-accent);
+}
+
+.page-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 5rem 1rem;
+  background-color: var(--color-bg-secondary);
+  border-radius: 1rem;
+  border: 1px dashed var(--color-border);
+  color: var(--color-text-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.empty-subtitle {
+  margin-top: 0.5rem;
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  font-weight: 400;
+}

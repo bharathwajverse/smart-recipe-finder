@@ -1,0 +1,71 @@
+.navbar {
+  background-color: var(--color-bg-primary);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition-normal);
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--color-text-primary);
+}
+
+.logo-icon {
+  color: var(--color-accent);
+}
+
+.logo-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-link, .user-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  color: var(--color-text-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color var(--transition-fast);
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: var(--color-accent);
+}
+
+.nav-link-icon {
+  color: var(--color-text-secondary);
+}
+
+.nav-link:hover .nav-link-icon {
+  color: var(--color-accent);
+}
+
+.login-btn {
+  padding: 0.4rem 1.25rem;
+}
+
+.theme-toggle:hover {
+  transform: rotate(15deg);
+}
+
