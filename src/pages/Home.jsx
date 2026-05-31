@@ -24,7 +24,7 @@ const Home = () => {
 
       const data = await response.json();
       setRecipes(data.meals || []);
-    } catch (err) {
+    } catch {
       setError('Something went wrong while fetching recipes. Please try again.');
       setRecipes([]);
     } finally {

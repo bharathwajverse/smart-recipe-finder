@@ -17,7 +17,7 @@ const LoginPage = () => {
     try {
       await login(email, password);
       navigate('/');
-    } catch (err) {
+    } catch {
       // Error handled by context (toast)
     } finally {
       setIsSubmitting(false);
